@@ -1,0 +1,1 @@
+cd "/home/user/sandbox" && NODE_PATH="/home/user/sandbox/node_modules" npx esbuild /tmp/smoke/entry.tsx --bundle --platform=node --format=cjs --outfile=/tmp/smoke/bundle.cjs --loader:.jpg=dataurl --loader:.css=empty --jsx=automatic --log-level=error && node /tmp/smoke/runner.cjs
